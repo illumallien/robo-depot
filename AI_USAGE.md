@@ -1,0 +1,3 @@
+# Utilisation des outils d'intelligence artificielle
+
+La formulation du problème, les hypothèses de modélisation, le choix des algorithmes et les stratégies de résolution ont été définis par les membres du groupe à partir des connaissances acquises en cours. ChatGPT a servi d'outil d'assistance pour générer le code nécessaire à la mise en œuvre des approches retenues et au développement de l'interface graphique interactive. Il a également apporté une assistance aux tests, au protocole expérimental et à la rédaction. Les campagnes expérimentales principales ont été exécutées par le groupe. Les résultats CSV et les tests sont fournis pour permettre leur vérification.

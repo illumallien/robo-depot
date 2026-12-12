@@ -1,0 +1,19 @@
+test_all_presets_modes (test_audit.AuditTests.test_all_presets_modes) ... ok
+test_disconnected (test_audit.AuditTests.test_disconnected) ... ok
+test_exact_impossible (test_audit.AuditTests.test_exact_impossible) ... ok
+test_exact_swap (test_audit.AuditTests.test_exact_swap) ... ok
+test_invalid_jump (test_audit.AuditTests.test_invalid_jump) ... ok
+test_edge (test_engine.Tests.test_edge) ... ok
+test_hold (test_engine.Tests.test_hold) ... ok
+test_impossible (test_engine.Tests.test_impossible) ... ok
+test_presets (test_engine.Tests.test_presets) ... ok
+test_reservations (test_engine.Tests.test_reservations) ... ok
+test_start_goal (test_engine.Tests.test_start_goal) ... ok
+test_swap (test_engine.Tests.test_swap) ... ok
+test_unreachable (test_engine.Tests.test_unreachable) ... ok
+test_vertex (test_engine.Tests.test_vertex) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.127s
+
+OK
